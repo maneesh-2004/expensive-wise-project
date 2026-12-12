@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Expense-Wise Project</title>
+
+    <!-- CSS Connected -->
+    <link rel="stylesheet" href="mini.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Expense-Wise</h1>
+        <p>Personal Expense Management System</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Dashboard</h2>
+
+        <div class="dashboard">
+
+            <div class="card">
+                <h3>Total Income</h3>
+                <h2 id="income">₹0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Expense</h3>
+                <h2 id="expense">₹0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Available Balance</h3>
+                <h2 id="balance">₹0</h2>
+            </div>
+
+        </div>
+
+        <div class="form-box">
+
+            <h2>Add Transaction</h2>
+
+            <form id="transactionForm">
+
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Enter Transaction Name"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Enter Amount"
+                    min="0.01"
+                    step="0.01"
+                    required>
+
+                   <select id="category">
+    <option value="Food">Food</option>
+    <option value="Shopping">Shopping</option>
+    <option value="Education">Education</option>
+    <option value="Travel">Travel</option>
+    <option value="Recharge">Recharge</option>
+    <option value="Other">Other</option>
+</select>
+
+                <select id="type">
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+                </select>
+
+                <button type="submit">Add Transaction</button>
+
+            </form>
+
+        </div>
+
+        <div class="history">
+
+            <h2>Transaction History</h2>
+            <ul id="transactionList"></ul>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript Connected -->
+    <script src="mini.js"></script>
+
+</body>
+</html>
