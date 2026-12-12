@@ -138,3 +138,14 @@ button:hover {
 .edit-btn:hover {
     background-color: #1d4ed8;
 }
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    background-color: #1e3a8a;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+}
